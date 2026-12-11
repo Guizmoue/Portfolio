@@ -17,7 +17,7 @@ During my academic studies, I first developed a deep interest in Mandarin and Ch
 
 ## Work Experience
 **Internship @ Storyzy (Paris - FR, April to October 2026)**  
-- At LLM & GenIA team, I devellope a tool capable of extracting narratives among multilingual dataset using the structuralism studies of mythes as framework and LLMs.  
+- Within the LLM & GenIA team, I developed a tool capable of extracting narratives among multilingual dataset using the structuralist studies of myths as framework and LLMs.  
 
 **Internship @ Ertim Lab - Inalco (Paris - FR, May to December 2025)**
 - At the ERTIM (INALCO) research unit specializing in NLP, I identified, analyzed, and monitored Chinese narratives across newspapers using structural semantics (Actantial model) and NLP tools (LLM and BERTopic).
